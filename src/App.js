@@ -34,7 +34,10 @@ const App = () => {
                 These rules produce different results, because this problem doesn't have one right answer.  So it's best to let the user explore.
                 </p>
                 <p>
-                A slider control on the axis affords adjustment of the bins.  In the histogram below, larger bin widths suggest the data might fit a normal distribution.  Smaller bin widths suggest a multimodal distribution.  (The generated data are in fact bimodal).
+                A slider control on the independent axis affords adjustment of the bins.  In the histogram below, larger bin widths suggest the data might fit a normal distribution.  Smaller bin widths suggest a multimodal distribution.  (The generated data are in fact bimodal).
+                </p>
+                <p>
+                JMP software enables interactive adjustment of both bin width and bin offset by means of a "grabber" tool (JMP, 2026). To provide a visual affordance, bin offset could be adjusted by a second slider placed below the first.
                 </p>
             </div>
             <div className="Graph">
@@ -85,6 +88,7 @@ const App = () => {
                 <h2>Further Reading</h2>
                 <ul>
                     <li>Freedman, D. and Diaconis, P. (1981). "On the histogram as a density estimator: L2 theory". Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete. 57 (4): 453–476. <a href="https://bayes.wustl.edu/Manual/FreedmanDiaconis1_1981.pdf">https://bayes.wustl.edu/Manual/FreedmanDiaconis1_1981.pdf</a>.</li><br/>
+                    <li>JMP Statistical Discovery LLC (2026). Using JMP® 19. Cary, NC: JMP Statistical Discovery LLC, 483.</li><br/>
                     <li>Scott, D. W. (1979). "On optimal and data-based histograms". Biometrika. 66 (3): 605–610. <a href="https://doi.org/10.2307/2335182">https://doi.org/10.2307/2335182</a>.</li><br/>
                     <li>Shneiderman, B. (1996). "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations". In Proceedings of the IEEE Symposium on Visual Languages, Sept. 1996, 336-343. <a href="https://www.cs.umd.edu/~ben/papers/Shneiderman1996eyes.pdf">https://www.cs.umd.edu/~ben/papers/Shneiderman1996eyes.pdf</a>.</li><br/>
                     <li>Sturges, H. A. (1926). "The choice of a class interval". Journal of the American Statistical Association. 21 (153): 65–66. <a href="https://www.jstor.org/stable/2965501">https://www.jstor.org/stable/2965501</a>.</li><br/>
